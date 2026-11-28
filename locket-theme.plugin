@@ -1,0 +1,12 @@
+#!name=Locket Camera Theme Unlock
+#!desc=Mo khoa Camera Theme (DIGICAM / POINT & SHOOT / NOIR ...) + Gold
+#!homepage=https://github.com/nhangom/locket-test
+#!icon=https://raw.githubusercontent.com/nhangom/locket-test/main/frames/pb_001.png
+
+[Script]
+http-response ^https:\/\/firebaseremoteconfig\.googleapis\.com\/ script-path=https://raw.githubusercontent.com/nhangom/locket-test/main/locket_theme_gold.js, requires-body=true, timeout=30, tag=Locket RC
+http-response ^https:\/\/firebaseremoteconfigrealtime\.googleapis\.com\/ script-path=https://raw.githubusercontent.com/nhangom/locket-test/main/locket_theme_gold.js, requires-body=true, timeout=30, tag=Locket RC realtime
+http-response ^https:\/\/api\.revenuecat\.com\/ script-path=https://raw.githubusercontent.com/nhangom/locket-test/main/locket_theme_gold.js, requires-body=true, timeout=30, tag=Locket Gold
+
+[MITM]
+hostname = %APPEND% firebaseremoteconfig.googleapis.com, firebaseremoteconfigrealtime.googleapis.com, api.revenuecat.com
